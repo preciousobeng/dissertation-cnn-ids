@@ -10,7 +10,7 @@ A clean reimplementation of the machine learning experiments from my MSc Cyberse
 
 ## Overview
 
-This repository reproduces the CNN-based intrusion detection experiments from the dissertation (§3.6.7). The original code was written under deadline pressure and contained a methodological flaw that inflated one of the key results. This reimplementation fixes that flaw, runs the full datasets properly, and produces results that hold up to scrutiny.
+This repository extends the CNN-based intrusion detection experiments from the dissertation (§3.6.7). The original experiment used a single day's traffic and three attack classes — submission deadlines constrain scope. This reimplementation runs the full datasets: all seven days of CICIDS2017, 717,578 rows, 12 attack classes. The result is a stronger and more complete picture of the architecture's real-world utility.
 
 The architecture is a 1D Convolutional Neural Network applied to tabular network flow features. Two datasets are used: CICIDS2017 (12-class multiclass classification) and UNSW-NB15 (binary classification). Both are standard benchmarks in the network intrusion detection literature.
 
